@@ -1,0 +1,13 @@
+{
+  "name": "CanoQy Measure",
+  "short_name": "CanoQy",
+  "description": "Local canopy cover measurement with manual mask editing.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F5F1",
+  "theme_color": "#157347",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any mask"}
+  ]
+}
